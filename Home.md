@@ -1,4 +1,4 @@
-![TCKDB logo](https://github.com/tckdb/TCKDB/master/logo/TCKDB-logo.jpg)
+![TCKDB logo](https://github.com/tckdb/TCKDB/blob/master/logo/TCKDB-logo.jpg)
 # Welcome to the TCKDB Developer's Guide
 
 ***TCKDB is an initialism of 'Theoretical Chemical Kinetic Database.'***
