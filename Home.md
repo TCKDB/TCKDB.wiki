@@ -1,4 +1,6 @@
+<center>
 <img src="https://github.com/tckdb/TCKDB/blob/master/logo/TCKDB-logo.jpg" width="25%" height="25%">
+</center>
 
 # Welcome to the TCKDB Developer's Guide
 
