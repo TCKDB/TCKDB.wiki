@@ -1,4 +1,4 @@
-<img src="https://github.com/tckdb/TCKDB/blob/master/logo/TCKDB-logo.jpg" width="25%" height="25%">
+<img src="https://github.com/tckdb/TCKDB/blob/master/tckdb/frontend/public/grf/TCKDB-logo.jpg" width="20%" height="20%">
 
 # Welcome to the TCKDB Developer's Guide
 
