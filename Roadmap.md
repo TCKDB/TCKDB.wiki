@@ -1,4 +1,8 @@
-1. Write classes for the molecular properties of Species, SpeciesEntry, VDW, VDWEntry, TransitionState, TransitionStateEntry, Reaction, ReactionEntry, Network, NetworkEntry
-2. Make a dumper function for SpeciesEntry, VDWEntry, TransitionStateEntry, ReactionEntry, NetworkEntry
-3. Write a parser for these entries
-4. Write tests
+## Models and schemas
+1. Add encorr
+2. Add Species
+3. Add Reaction
+4. Add Network
+
+## Documentation
+1. Compile with FastAPI, upload at least Species
