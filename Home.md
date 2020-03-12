@@ -5,5 +5,4 @@
 ***TCKDB is an initialism of 'Theoretical Chemical Kinetic Database.'***
 
 ## Developer Guides
-* [TCKDB's Code of Conduct](https://github.com/tckdb/TCKDB/blob/master/CODE_OF_CONDUCT.md) outlines expected conduct and responsibilities to help foster a harassment-free environment.
-* [[TCKDB's Codebase Contributor Guidelines|TCKDB's-Codebase-Contributor-Guidelines]]
+* [[TCKDB's Codebase Contributor Guidelines|Contributor-Guidelines]]
