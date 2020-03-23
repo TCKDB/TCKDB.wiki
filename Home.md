@@ -14,5 +14,5 @@ For additional information, please see the links below:
 - Post issues and bugs on the [Github Issues Page](http://www.github.com/tckdb/TCKDB/issues)
 
 ## Developer Guides
-- [[T3's Roadmap|Roadmap]]: Describe features we'd like to implement in TCKDB.
-- [[T3 Contributor Guidelines|Contributor-Guidelines]]: Process for contributing to TCKDB.
+- [[TCKDB's Roadmap|Roadmap]]: Describe features we'd like to implement in TCKDB.
+- [[TCKDB Contributor Guidelines|Contributor-Guidelines]]: Process for contributing to TCKDB.
