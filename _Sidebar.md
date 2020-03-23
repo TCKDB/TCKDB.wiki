@@ -2,6 +2,6 @@
 
 ### Guidelines
 - [[Contributor Guidelines|Contributor-Guidelines]]
-- [[DB structure|DB-Structure]]
+- [[DB relations|DB-Relations]]
 
 [[Roadmap|roadmap]]
