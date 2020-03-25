@@ -20,3 +20,7 @@
 - Bot: many to one (optional)
 - Literature: many to one (optional)
 - Reactions: many to many
+
+### NonPhysicalSpecies
+- Author: many (Species) to many (Authors)
+- Bot: many to one (optional)
