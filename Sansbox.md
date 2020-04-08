@@ -16,4 +16,5 @@
 - Relational Databases with SQLAlchemy: Introduction lesson: https://janash.github.io/sqlalchemy-tutorial/04-creating-database/index.html
 - Relational Databases with SQLAlchemy: Relationships lesson: https://janash.github.io/sqlalchemy-tutorial/05-sqlalchemy-relationships/index.html
 - FastAPI for REST API
+- Use plotly https://plotly.com/python/
 
