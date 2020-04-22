@@ -37,6 +37,8 @@ Advantages of association tables: many-to-many, facilitates queries
 - literature_networks
 - species_reactions
 - reactions_networks
+- levels_species (important for querying be level)
+- ess_species
 
 ## Pointer hierarchy (connections w/o association tables)
-- Species: trans, L-J, freq, en_corr, levels, ess
+- Species: trans, L-J, freq, en_corr
