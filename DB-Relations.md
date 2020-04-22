@@ -14,6 +14,8 @@
 - L-J (Lannard-Jones coefficients)
 - freq (frequency scaling factor)
 - en_corr (energy corrections)
+- levels
+- ess
 
 ## Association tables
 Advantages of association tables: many-to-many, facilitates queries
@@ -37,4 +39,4 @@ Advantages of association tables: many-to-many, facilitates queries
 - reactions_networks
 
 ## Pointer hierarchy (connections w/o association tables)
-- Species: trans, L-J, freq, en_corr
+- Species: trans, L-J, freq, en_corr, levels, ess
