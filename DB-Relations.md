@@ -1,26 +1,37 @@
-## DB relations:
+# DB structure
 
-### Species
-- Author: many (Species) to many (Authors)
-- Bot: many to one (optional)
-- Literature: many to one (optional)
-- trans: many to one (optional)
-- L-J: many to one (optional)
-- freq: many to one
-- en_corr: many to one (optional)
+## Primary tables
+- Species
+- NonPhysicalSpecies
+- Reactions
+- Networks
 
-### Reaction
-- Author: many to many
-- Bot: many to one (optional)
-- Literature: many to one (optional)
-- Species: many to many
+## Secondary tables
+- Author
+- Bot
+- Literature
+- trans (energy transfer model)
+- L-J (Lannard-Jones coefficients)
+- freq (frequency scaling factor)
+- en_corr (energy corrections)
 
-### Network
-- Author: many to many
-- Bot: many to one (optional)
-- Literature: many to one (optional)
-- Reactions: many to many
-
-### NonPhysicalSpecies
-- Author: many (Species) to many (Authors)
-- Bot: many to one (optional)
+## Association tables
+Advantages of association tables: many-to-many, facilitates queries
+- author_species
+- author_npspecies
+- author_reactions
+- author_networks
+- reviewer_species
+- reviewer_npspecies
+- reviewer_reactions
+- reviewer_networks
+- bot_species
+- bot_npspecies
+- bot_reactions
+- bot_networks
+- literature_species
+- literature_npspecies
+- literature_reactions
+- literature_networks
+- species_reactions
+- reactions_networks
