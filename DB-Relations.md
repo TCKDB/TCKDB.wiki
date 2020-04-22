@@ -14,8 +14,8 @@
 - L-J (Lannard-Jones coefficients)
 - freq (frequency scaling factor)
 - en_corr (energy corrections)
-- levels
-- ess
+- levels (levels of theory)
+- ess (electronic structure software)
 
 ## Association tables
 Advantages of association tables: many-to-many, facilitates queries
