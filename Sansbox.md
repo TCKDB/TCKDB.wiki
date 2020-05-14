@@ -1,15 +1,9 @@
-### Finish Species:
-- Add foreign keys to other tables
-- Model tests
-- Schema and tests
-- Tag Jessica & Eliseo on the PR
-
 ### Send to collaborators:
 - ask re points that are uncertain
-- make a nice sharable format (https://datatables.net/, API docs based on docstring, FAST API)
-- email to see interest
+- make a nice shareable format (https://datatables.net/, API docs based on docstring, FAST API)
 
-### Proceed to Reaction and Network
+### Storage
+- BigQuery (https://en.wikipedia.org/wiki/BigQuery, https://cloud.google.com/bigquery/what-is-bigquery, https://cloud.google.com/bigquery/pricing)
 
 ## Misc
 - Basic relationships: https://docs.sqlalchemy.org/en/13/orm/basic_relationships.html
