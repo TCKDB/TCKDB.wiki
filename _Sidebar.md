@@ -3,6 +3,6 @@
 ### Guidelines
 - [[Contributor Guidelines|Contributor-Guidelines]]
 - [[DB relations|DB-Relations]]
-- [[Sand box|Sansbox]]
+- [[Sand box|Sandbox]]
 
 [[Roadmap|roadmap]]
