@@ -13,3 +13,5 @@
 - Use plotly https://plotly.com/python/
 - website: https://www.ebi.ac.uk/chembl/
 
+### SQLAlchemy links
+- https://hackersandslackers.com/sqlalchemy-data-models/
